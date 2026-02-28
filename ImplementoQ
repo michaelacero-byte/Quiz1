@@ -1,0 +1,27 @@
+#include <iostream>
+
+// Definición de la función
+void imprimirCombinacionesPares(int arreglo[], int n) {
+    for (int i = 0; i < n; i++) {
+        for (int j = 0; j < n; j++) {
+            std::cout << arreglo[i] << "-" << arreglo[j] << "  ";
+        }
+        std::cout << std::endl; // Salto de línea para mayor claridad
+    }
+}
+
+int main() {
+    // Ejemplo de uso
+    int miArreglo[] = {1, 2};
+    int tamano = 3;
+
+    std::cout << "Generando combinaciones..." << std::endl;
+    imprimirCombinacionesPares(miArreglo, tamano);
+
+    return 0;
+}
+
+**Explicación de la complejidad $O(n^2)
+La estructura garantiza una complejidad de $O(n^2)$ debido a que utilizamos dos bucles anidados que iteran sobre el tamaño total del arreglo ($n$):
+Bucle externo: Se ejecuta $n$ veces.Bucle interno: Por cada una de las iteraciones del bucle externo, este se ejecuta otras n veces.Total de operaciones:
+La operación de impresión se realiza $n \times n = n^2$ veces. Como cada impresión es una operación de tiempo constante, el tiempo de ejecución crece de forma cuadrática respecto al tamaño de la entrada.**
